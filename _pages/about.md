@@ -13,6 +13,14 @@ Hey there! I’m a Ph.D. student at **Michigan State University**, where I am wo
 
 ### Conference Papers
 
+<img src="https://img.shields.io/badge/ICLR-2027-blue?style=flat-square"> **LMF: Learning Minority Factors for Decomposable Minority Generation**<br>
+In *International Conference on Learning Representations (ICLR)*, 2027<br>
+<u>Yanyi Zhang</u>, Xiaoming Liu
+
+<img src="https://img.shields.io/badge/ICLR-2027-blue?style=flat-square"> **GTR-HOI: Ground, Transport, and Reinforce for Weakly Supervised HOI Detection**<br>
+In *International Conference on Learning Representations (ICLR)*, 2027<br>
+Yixin Guo, <u>Yanyi Zhang</u>, Qi Jia, Weimin Wang, Yanming Guo, Yu Liu
+
 <img src="https://img.shields.io/badge/NeurIPS-2024-blue?style=flat-square"> **Not Just Object, But State: Compositional Incremental Learning without Forgetting**<br>
 In *Advances in Neural Information Processing Systems (NeurIPS)*, 2024<br>
 <u>Yanyi Zhang</u>, Binglin Qiu, Qi Jia, Yu Liu, Ran He
